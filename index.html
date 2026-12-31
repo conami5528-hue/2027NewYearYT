@@ -18,11 +18,11 @@ p{margin:4px 0}a{color:#9cc4ff}.sub,.meta,.src,.note{color:#a9afc9;font-size:14p
 .col{position:relative}.bk{position:absolute;left:0;right:0;border:1px solid var(--c);border-radius:6px;background:#1d4353;padding:4px 6px;overflow:hidden;font-size:14px;line-height:1.35;overflow-wrap:anywhere}
 .bk small{display:block;color:#c3c8de;font-size:12px}.bk a{color:var(--c);font-weight:700;display:inline-block;white-space:nowrap}.ok{background:color-mix(in srgb,var(--c) 24%,#181c2f)}.gu{border-style:dashed;background:#252a45}
 .fire{border:0;background:#feca57;color:#10121c;font-size:12px;line-height:1.5;padding:0 6px;font-weight:700}.fire a{color:#10121c}
-.now{position:absolute;left:44px;right:0;border-top:3px solid #ff3b3b;z-index:1;pointer-events:none;box-shadow:0 0 8px #ff3b3b}
-.ax .nowt{background:#ff3b3b;color:#fff;font-weight:700;border-radius:4px;padding:0 4px;z-index:3}[hidden]{display:none!important}
+.now{position:absolute;left:44px;right:0;border-top:3px solid #fff;z-index:1;pointer-events:none;box-shadow:0 0 0 1px #10121c,0 0 8px #000}
+.ax .nowt{background:#fff;color:#10121c;font-weight:700;border-radius:4px;padding:0 4px;z-index:3}[hidden]{display:none!important}
 .est .nowp{color:#fff;font-size:15px;font-weight:700}
-.mini{padding:2px 32px 0 6px;white-space:nowrap}.mini small{display:inline;margin-right:4px}.x{position:absolute;top:2px;right:2px;width:28px;height:19px;border:0;border-radius:5px;background:rgba(0,0,0,.35);color:#fff;font-size:14px;line-height:1;cursor:pointer;padding:0}.x:hover{background:#ff3b3b}
-.bk{transition:top .3s,height .3s}.on{box-shadow:0 0 0 2px #fff;background:#8a1f2b}.on small::after{content:" 台上";color:#fff;font-weight:700}.on a{color:#fff}
+.mini{padding:2px 32px 0 6px;white-space:nowrap}.mini small{display:inline;margin-right:4px}.x{position:absolute;top:2px;right:2px;width:28px;height:19px;border:0;border-radius:5px;background:rgba(0,0,0,.35);color:#fff;font-size:14px;line-height:1;cursor:pointer;padding:0}.x:hover{background:#10121c}
+.bk{transition:top .3s,height .3s}.on{box-shadow:0 0 0 2px #fff;background:var(--c);color:#10121c;font-weight:700}.on small{color:#10121c}.on small::after{content:" 台上";font-weight:700}.on a{color:#10121c}
 .mini.on small::after{content:none}
 .bar{background:#2b2f45;border:1px solid #454b6b;padding:0 30px 0 6px;white-space:nowrap;cursor:pointer}.bar small,.bar span{display:none}.bar::before{content:attr(data-n);color:#a9afc9;font-size:12px;line-height:18px;display:block;overflow:hidden;text-overflow:ellipsis}.bar .x{top:0;height:18px;background:none}.bar .x:hover{background:#1f7a4d}
 .ops{display:flex;gap:8px;margin-top:8px}.ops button{background:#3a3f5c;color:#fff;border:0;border-radius:8px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}.ops button:disabled{opacity:.4;cursor:default}
@@ -42,17 +42,18 @@ article li{display:flex;gap:10px;padding:4px 0;border-bottom:1px solid #262b45}a
 .hzonly,.rl{display:none}.hz .hzonly{display:block}.hz .vonly,.hz .hd{display:none}#view{margin-left:auto}
 .hz .est{padding:12px 10px}.hz .eg{display:block;min-width:0;width:2340px}.hz .ax{position:relative;height:24px;background:none;z-index:0}.hz .ax i{transform:translateX(-50%);white-space:nowrap}.hz .ax i:first-child{transform:none}
 .hz .eg u{top:22px;bottom:0;right:auto;border-top:0;border-left:1px solid #2f3557}.hz .eg u.mid{border-top:0;border-left:2px solid #feca57}
-.hz .now{top:20px;bottom:0;right:auto;border-top:0;border-left:3px solid #ff3b3b}
+.hz .now{top:20px;bottom:0;right:auto;border-top:0;border-left:3px solid #fff}
 .hz .col{height:64px;margin-bottom:5px}.hz .rl{display:block;position:sticky;left:0;z-index:3;width:76px;height:64px;background:#181c2f;padding-right:4px;overflow:hidden}
 .rl .tag{display:block;text-align:center;padding:3px 0;font-size:14px;line-height:20px}.rl small{display:block;font-size:10.5px;line-height:15px;color:#c3c8de;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}.rl small+small{margin-top:0}
 .hz .bk{top:0;height:64px;right:auto;padding:3px 5px;font-size:13px;line-height:1.3;transition:left .3s,width .3s}.hz .bk span{display:none}.hz .bk::before{content:none}.hz .bk::after{content:attr(data-n);display:block}.hz .bk small{white-space:nowrap}.hz .on small::after{content:none}.hz .x{width:24px;height:20px;top:1px;right:1px}
 .hz .bk{overflow:clip}.hz .bk:not(.bar):not(.mini):not(.fire) small,.hz .bk:not(.bar):not(.mini):not(.fire)::after{position:sticky;left:82px;width:max-content;max-width:100%}.hz .rl{box-shadow:0 0 0 2px #181c2f}
 .hz .fire{padding:3px 0;text-align:center;font-size:12px}.hz .full{width:max-content!important;max-width:240px;min-width:110px;z-index:2;padding-right:30px}
 .hz .bar,.hz .mini:not(.full){padding:17px 0 0;white-space:nowrap}.hz .bar::after,.hz .mini:not(.full)::after{writing-mode:vertical-rl;font-size:11px;line-height:20px;margin:auto;max-height:44px;overflow:hidden}.hz .bar::after{color:#a9afc9}.hz .mini:not(.full) small{display:none}.hz .bar .x,.hz .mini:not(.full) .x{top:0;right:0;width:100%;height:17px;font-size:11px}
+#disc summary{display:inline-block;list-style:none;cursor:pointer;background:#262b45;color:#c3c8de;border-radius:20px;padding:3px 14px;font-size:13px}#disc summary::-webkit-details-marker{display:none}#disc summary::after{content:" ▾"}#disc[open] summary::after{content:" ▴"}#disc p{font-size:14px;color:#a9afc9}
 </style></head><body><main>
 <h1>2027 跨年晚會 YouTube 直播時間表</h1>
-<p class="sub">台灣場次，2026-12-31（四）晚上到 2027-01-01 凌晨。資料整理於 12/31 上午，實際上台時間以現場為準。</p>
-<p>14 場晚會已開好 YouTube 直播頁。桃園、新竹、台中、台東有每組的上台時間；台北、高雄、花蓮、嘉義市只公布順序，時間是估的；其他場只公布部分順序或卡司。</p>
+<details id="disc"><summary>免責說明</summary><p class="sub">台灣場次，2026-12-31（四）晚上到 2027-01-01 凌晨。資料整理於 12/31 上午，實際上台時間以現場為準。</p>
+<p>14 場晚會已開好 YouTube 直播頁。桃園、新竹、台中、台東有每組的上台時間；台北、高雄、花蓮、嘉義市只公布順序，時間是估的；其他場只公布部分順序或卡司。</p></details>
 <div class="nav"><a class="tag" style="--c:#ff9f43" href="#taoyuan">桃園</a><a class="tag" style="--c:#1dd1a1" href="#hsinchu">新竹</a><a class="tag" style="--c:#54a0ff" href="#taichung">台中</a><a class="tag" style="--c:#ff6b81" href="#taitung">台東</a><a class="tag" style="--c:#a29bfe" href="#taipei">台北</a><a class="tag" style="--c:#feca57" href="#kaohsiung">高雄</a><a class="tag" style="--c:#48dbfb" href="#hualien">花蓮</a><a class="tag" style="--c:#ff9ff3" href="#chiayi">嘉義市</a><a class="tag" style="--c:#7bed9f" href="#lihpao">台中麗寶</a><a class="tag" style="--c:#70a1ff" href="#newtaipei">新北</a><a class="tag" style="--c:#eccc68" href="#donggang">屏東東港</a><a class="tag" style="--c:#ff7f50" href="#tainan">台南</a><a class="tag" style="--c:#5f9ea0" href="#yilan">宜蘭市</a><a class="tag" style="--c:#badc58" href="#tianzhong">彰化田中</a></div>
 <h2>幾點看誰</h2><section class="est">
 <details id="help" open><summary>說明</summary>
@@ -170,7 +171,7 @@ article li{display:flex;gap:10px;padding:4px 0;border-bottom:1px solid #262b45}a
     put(label, (m - S) * PX);
     label.textContent = hm(m);
     text.hidden = false;
-    text.textContent = on ? '現在 ' + hm(m) + '，看紅線的位置。' : m < S ? '現在 ' + hm(m) + '，17:30 開始後會出現紅色時間線。' : '跨年晚會都結束了。';
+    text.textContent = on ? '現在 ' + hm(m) + '，看白線的位置。' : m < S ? '現在 ' + hm(m) + '，17:30 開始後會出現白色時間線。' : '跨年晚會都結束了。';
     cols.forEach(function (acts) {
       var cur = null;
       acts.forEach(function (t) { if (on && !t.gone && !t.fire && t.a <= m + 0.01 && m < t.b) cur = t; });
